@@ -1,7 +1,11 @@
-Want a Hex package but don't have the time or the skill? Write it below.
+Want a Hex package or other Elixir/Erlang tool, but don't have the time or the skill? Write it below.
 
-Looking for something to code in Elixir or Erlang, perhaps on a hack night? See below for inspiration. Don't forget to update the "Status" if you want others to know you're on it.
+Looking for something to code, perhaps on a hack night? See below for inspiration. Don't forget to update the "Status" if you want others to know you're on it.
+
+## Hex packages
 
 What | Details | Status
 -----|---------|-------
 Plug to transform Emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
+
+## Other stuff
