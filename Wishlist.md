@@ -9,3 +9,8 @@ What | Details | Status
 Plug to transform Unicode emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
 
 ## Other stuff
+
+Web services or whatever.
+
+What | Details | Status
+-----|---------|-------
