@@ -6,6 +6,6 @@ Looking for something to code, perhaps on a hack night? See below for inspiratio
 
 What | Details | Status
 -----|---------|-------
-Plug to transform Emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
+Plug to transform Unicode emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
 
 ## Other stuff
