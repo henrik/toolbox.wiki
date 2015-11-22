@@ -14,7 +14,7 @@ Web version of `:observer.start` | Or make `:observer.start` work on heroku in a
 
 ## Other stuff
 
-Web services or whatever.
+Web services, blog posts, courses, whatever.
 
 What | Details | Status
 -----|---------|-------
