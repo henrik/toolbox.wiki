@@ -9,7 +9,7 @@ Looking for something to code, perhaps on a hack night? See below for inspiratio
 What | Details | Status
 -----|---------|-------
 Plug to transform Unicode emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
-Delegate macro | Something like `defp post(path, data), do: Endpoint.post(path, data)` -> `delegatep :post, to: Endpoint`. Both public and private versions. | Unclaimed
+Delegate macro | Something like `delegatep :post, to: Endpoint` that expands to `defp post(path, data), do: Endpoint.post(path, data)`. Both public and private versions. | Unclaimed
 
 ## Other stuff
 
