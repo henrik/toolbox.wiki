@@ -11,6 +11,7 @@ What | Details | Status
 Plug to transform Unicode emoji into image tags | See [this issue](https://github.com/henrik/toolbox/issues/4). | Unclaimed
 Delegate macro | Something like `delegatep :post, to: Endpoint` that expands to `defp post(path, data), do: Endpoint.post(path, data)`. Both public and private versions. | Unclaimed
 Web version of `:observer.start` | Or make `:observer.start` work on heroku in a easy enough way (X11 forwarding from the web process) | Unclaimed
+SAML authentication | An implementation of [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for Elixir | Unclaimed
 
 ## Other stuff
 
