@@ -20,4 +20,5 @@ Web services, blog posts, courses, whatever.
 
 What | Details | Status
 -----|---------|-------
+Example app: Keeping client data up-to-date | A phoenix app example of how to use channels to make sure all clients have the latest data, even if they go offline for a few seconds while an update arrives. Maybe by passing the latest data to the client on re-joining a channel? Proof of concept, can it be made 100% reliable? <br><br> Bonus points for handling large data sets where the entire data set can't be downloaded at once, or where you will only have the data that arrives after you initially joined. <br> <br> Also explore delivering messages in the order they where sent. | Unclaimed
 - | - | -
