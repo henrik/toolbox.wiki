@@ -13,7 +13,7 @@ Delegate macro | Something like `delegatep :post, to: Endpoint` that expands to 
 Web version of `:observer.start` | Or make `:observer.start` work on heroku in a easy enough way (X11 forwarding from the web process) | Unclaimed
 SAML authentication | An implementation of [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for Elixir | Unclaimed
 Hex.pm API client | Perhaps something [like this](https://github.com/henrik/toolbox/blob/fd8830f66a31ad0e948aa2ee2da26dc7f779d505/lib/hex_client.ex) but proper. There's also an undocumented(?) client [here](https://github.com/hexpm/hex/blob/master/lib/hex/api.ex). Bonus points: Automatically handle rate limiting (maybe that could be made into a reusable lib). | Unclaimed
-Library to determine whether a given day is a holiday in a country. | See [holidays ruby gem](https://github.com/holidays/holidays). | Unclaimed
+Library to determine whether a given day is a holiday in a country. | See [holidays ruby gem](https://github.com/holidays/holidays). | In Progress [CoderDennis](https://github.com/CoderDennis)
 ## Other stuff
 
 Web services, blog posts, courses, whatever.
