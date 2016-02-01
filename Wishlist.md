@@ -14,6 +14,7 @@ Web version of `:observer.start` | Or make `:observer.start` work on heroku in a
 SAML authentication | An implementation of [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for Elixir | Unclaimed
 Hex.pm API client | Perhaps something [like this](https://github.com/henrik/toolbox/blob/fd8830f66a31ad0e948aa2ee2da26dc7f779d505/lib/hex_client.ex) but proper. There's also an undocumented(?) client [here](https://github.com/hexpm/hex/blob/master/lib/hex/api.ex). Bonus points: Automatically handle rate limiting (maybe that could be made into a reusable lib). | Unclaimed
 <strike>Library to determine whether a given day is a holiday in a country.</strike> | See [holidays ruby gem](https://github.com/holidays/holidays). | [Published to hex](https://hex.pm/packages/holidays) by [CoderDennis](https://github.com/CoderDennis)
+POP3 and IMAP client | High level hex package for reading email | Unclaimed
 ## Other stuff
 
 Web services, blog posts, courses, whatever.
